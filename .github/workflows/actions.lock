@@ -3,6 +3,11 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/cifuzz.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/upload-artifact@v7.0.2'
+        - 'github/codeql-action@v4.39.5'
+        - 'google/oss-fuzz@master'
     '.github/workflows/clang.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/cmake.yml':
@@ -92,6 +97,11 @@ dependencies:
         commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
+    'google/oss-fuzz@master':
+        ref: 'master'
+        commit: 'sha1-d1e7ffe9b36756bf6805e83106071f93f3f2502b'
+        owner_id: 1342004
+        repo_id: 63809205
     'lukka/run-vcpkg@v11':
         ref: 'v11'
         commit: 'sha1-b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2'

@@ -2,7 +2,7 @@ name: MinGW
 
 on:
   push:
-    branches: ["master"]
+    branches: ["master", "tmp-ci-run"]
     tags: ["4.*"]
   pull_request:
     branches: ["master"]
